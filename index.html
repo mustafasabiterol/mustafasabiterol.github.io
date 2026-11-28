@@ -625,8 +625,8 @@ h2{text-transform:none;font-stretch:100%;font-weight:600;font-size:clamp(32px,4.
       </div>
       <div class="side rv">
         <div class="idcard"><img src="img/profil.webp" alt="Mustafa Sabit Erol" width="92" height="92" decoding="async"><div><span class="mono"><span lang="tr">PERSONEL · BMÜ-26</span><span lang="en">CREW · CMPE-26</span></span><b>Mustafa Sabit Erol</b><span class="mono">Konya · Ankara · Niğde</span></div></div>
-        <p lang="tr">KTO Karatay Üniversitesi Bilgisayar Mühendisliği'nden 2026'da onur öğrencisi olarak mezun oldum. SIMSOFT'ta iki kameralı görsel SLAM, AIMSOFT'ta metasezgisel optimizasyon üzerinde çalıştım; TEKNOFEST Savaşan İHA takımında mekanik tasarımda yer aldım.</p>
-        <p lang="en">I graduated in Computer Engineering from KTO Karatay University in 2026 as an honor student. I worked on dual-camera visual SLAM at SIMSOFT and metaheuristic optimization at AIMSOFT, and did mechanical design for a TEKNOFEST fighter-UAV team.</p>
+        <p lang="tr">KTO Karatay Üniversitesi Bilgisayar Mühendisliği'nden 2026'da onur öğrencisi olarak mezun oldum. SIMSOFT'ta iki kameralı görsel SLAM, AIMSOFT'ta metasezgisel optimizasyon üzerinde çalıştım; TEKNOFEST Savaşan İHA takımında parça seçimi ve takım koordinasyonunda görev aldım.</p>
+        <p lang="en">I graduated in Computer Engineering from KTO Karatay University in 2026 as an honor student. I worked on dual-camera visual SLAM at SIMSOFT and metaheuristic optimization at AIMSOFT, and took part in component selection and team coordination for a TEKNOFEST fighter-UAV team.</p>
       </div>
     </div>
     <div class="stats rv">
@@ -777,7 +777,7 @@ const ILLB=()=>({
  fab:svg(`<g transform="translate(200 150)" stroke="${C}"><g class="spinc" style="animation-duration:16s">
    <polygon points="0,-80 70,-40 70,40 0,80 -70,40 -70,-40"/><line x2="0" y2="-80"/><line x2="70" y2="40"/><line x2="-70" y2="40"/></g></g>
    ${rep(12,4,(r,i)=>`<line x1="120" y1="${266-i*4}" x2="280" y2="${266-i*4}" stroke="${V}" opacity="${(.15+i*.05).toFixed(2)}"/>`)}
-   <text x="16" y="22" fill="${D}">${tt('MEKANİK TASARIM · İHA GÖVDESİ','MECHANICAL DESIGN · UAV AIRFRAME')}</text>`),
+   <text x="16" y="22" fill="${D}">${tt('PARÇA SEÇİMİ · İHA','COMPONENT SELECTION · UAV')}</text>`),
  iot:svg(`<rect x="140" y="110" width="120" height="80" stroke="${W}"/><text x="170" y="155" fill="${W}" font-size="13">ESP32</text>
    ${rep(10,7,(r,i)=>`<line x1="${150+i*11}" y1="110" x2="${150+i*11}" y2="98" stroke="${D}"/><line x1="${150+i*11}" y1="190" x2="${150+i*11}" y2="202" stroke="${D}"/>`)}
    <g stroke="${C}"><path d="M290 150 q20 -20 0 -40" class="blink"/><path d="M304 158 q32 -34 0 -64" class="blink" style="animation-delay:.3s"/></g>
@@ -833,7 +833,8 @@ const PROJ=[
   b:{tr:['IR alıcı ile sinyal kaydı, ESP32\'ye bağlı IR LED ile yeniden gönderim','Yerel web arayüzünden cihaz kontrolü','ESP8266 tabanlı, MQTT üzerinden uzaktan kontrol edilen otomatik yemlik'],en:['Signal capture with an IR receiver, replay through an ESP32-driven IR LED','Device control from a local web interface','ESP8266 pet feeder controlled remotely over MQTT']}}
 ];
 const TL=[
- {w:{tr:'Ağustos 2026',en:'August 2026'},h:{tr:'LEVEL UP AI · ROKETSAN & Coderspace Yapay Zekâ Workshop Programı',en:'LEVEL UP AI · ROKETSAN & Coderspace AI Workshop Program'},p:{tr:'Üç günlük yapay zekâ atölyesi (19–21 Ağustos), katılım sertifikası.',en:'Three-day AI workshop (19–21 August), certificate of participation.'}},
+ {w:{tr:'Kasım 2026',en:'November 2026'},h:{tr:'HackerRank · Problem Solving (Basic) Sertifikası',en:'HackerRank · Problem Solving (Basic) Certificate'},p:{tr:'Veri yapıları (array, string) ve algoritmalar (sıralama, arama) beceri sertifikası.',en:'Skill certificate covering data structures (arrays, strings) and algorithms (sorting, searching).'},u:'https://www.hackerrank.com/certificates/16ddaea74d85'},
+ {w:{tr:'Ağustos 2026',en:'August 2026'},h:{tr:'LEVEL UP AI · ROKETSAN & Coderspace Yapay Zekâ Workshop Programı',en:'LEVEL UP AI · ROKETSAN & Coderspace AI Workshop Program'},p:{tr:'Üç günlük yapay zekâ atölyesi (19–21 Ağustos), katılım sertifikası.',en:'Three-day AI workshop (19–21 August), certificate of participation.'},u:'https://coderspace.io/sertifikalar/07635471-096b-42f1-b34a-4c37a8b2378f'},
  {w:{tr:'Haziran 2026',en:'June 2026'},h:{tr:'KTO Karatay Üniversitesi · Bilgisayar Mühendisliği',en:'KTO Karatay University · Computer Engineering'},p:{tr:'GNO 3.41 / 4.00 · Onur Öğrencisi. Bitirme projesi: DuelKeep.',en:'GPA 3.41 / 4.00 · Honor Student. Graduation project: DuelKeep.'}},
  {w:{tr:'Temmuz 2025',en:'July 2025'},h:{tr:'SIMSOFT · Stajyer, Görsel SLAM',en:'SIMSOFT · Intern, Visual SLAM'},p:{tr:'Ankara, 20 iş günü. ROS 2, iki kameralı görsel SLAM, kamera kalibrasyonu, ORB-SLAM2 ve RTAB-Map analizi.',en:'Ankara, 20 working days. ROS 2, dual-camera visual SLAM, camera calibration, ORB-SLAM2 and RTAB-Map analysis.'}},
  {w:{tr:'Temmuz 2024',en:'July 2024'},h:{tr:'AIMSOFT · Yaz Stajyeri, Optimizasyon',en:'AIMSOFT · Summer Intern, Optimization'},p:{tr:'Niğde. Montaj hattı optimizasyonu için ABC ve ACO algoritmaları (Python), çözüm kalitesi ve yakınsama karşılaştırması.',en:'Niğde. ABC and ACO algorithms in Python for assembly line optimization, compared on quality and convergence.'}},
@@ -878,7 +879,7 @@ function renderProj(){
   bindTilt();bindMag();observe();
 }
 function renderTL(){
-  document.getElementById('timeline').innerHTML=TL.map(x=>`<div class="ti${x.next?' next':''} rv"><div class="when">${esc(T(x.w))}</div><div class="what"><h4>${esc(T(x.h))}</h4><p>${esc(T(x.p))}</p></div></div>`).join('');
+  document.getElementById('timeline').innerHTML=TL.map(x=>`<div class="ti${x.next?' next':''} rv"><div class="when">${esc(T(x.w))}</div><div class="what"><h4>${esc(T(x.h))}</h4><p>${esc(T(x.p))}${x.u?` <a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(T({tr:'Doğrula ↗',en:'Verify ↗'}))}</a>`:''}</p></div></div>`).join('');
   observe();
 }
 const dlg=document.getElementById('dlg');
